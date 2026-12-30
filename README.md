@@ -3,7 +3,7 @@
 
 > **Mission:** build the mathematics, statistical judgment, software engineering and market understanding required to research, implement, test and operate quantitative strategies — while developing a strong computer-science placement profile in parallel.
 
-[**Open the Academy dashboard →**](./index.html) · [Curriculum](./curriculum/ROADMAP.md) · [Free resources](./resources/RESOURCE_MAP.md) · [Projects](./projects/PROJECT_LADDER.md) · [Assessments](./assessments/ASSESSMENT_SYSTEM.md)
+[**Open the Academy dashboard →**](./index.html) · [Curriculum](./curriculum/ROADMAP.md) · [208 weekly milestones](./curriculum/WEEKLY_MILESTONES.md) · [Free resources](./resources/RESOURCE_MAP.md) · [Projects](./projects/PROJECT_LADDER.md) · [Assessments](./assessments/ASSESSMENT_SYSTEM.md)
 
 ---
 
